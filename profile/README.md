@@ -21,7 +21,7 @@ management, and operator-facing control through a unified system.
 
 <p align="center">
   <img
-    src="./profile/architecture.svg"
+    src="./profile/pushpak-gcs-dark.svg"
     alt="PUSHPAK GCS System Architecture"
   />
 </p>
